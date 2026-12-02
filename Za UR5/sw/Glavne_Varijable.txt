@@ -1,0 +1,10 @@
+﻿"StranicaKocke"=45
+"D1@Sketch1"="StranicaKocke"
+"D1@Boss-Extrude1"="StranicaKocke"
+"StranicaB"=65
+"D2@Sketch1"="StranicaB"
+"PromjerProvrta"=15
+"D1@Sketch2"="PromjerProvrta"
+"DubinaProvrta"=10
+"D1@Cut-Extrude1"="DubinaProvrta"
+"RadiusKljunSpojnika" = 11
