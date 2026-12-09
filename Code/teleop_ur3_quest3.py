@@ -53,7 +53,7 @@ MAX_ROT_STEP_RAD = 0.025     # Max ~1.4 deg per 8 ms tick
 UR3_SHOULDER_POS = np.array([0.0, 0.0, 0.1519], dtype=float)
 MAX_FLANGE_REACH_M = 0.43    # Well inside UR3 0.457 m elbow lockout / 0.50 m max reach
 MIN_BASE_XY_M = 0.14         # Keep flange outside base column / shoulder singularity
-MIN_TCP_Z_M = -0.015           # Table safety floor (meters in UR3 Base Z; adjust to your table)
+MIN_TCP_Z_M = -0.030         # Table safety floor (meters in UR3 Base Z; adjust to your table)
 MAX_TCP_Z_M = 0.52           # Overhead ceiling
 
 # Wrist 3 (joint index 5) allowed rotation range: [360 deg, 540 deg]
