@@ -1,0 +1,13 @@
+# Python >= 3.12 (LeRobot 0.7 requirement). Use a fresh venv or conda env.
+# Versions checked 19 Dec 2026.
+lerobot[dataset,intelrealsense,smolvla]==0.7.1   # LeRobotDataset, RealSenseCamera (pyrealsense2), SmolVLA
+ur_rtde==1.6.6
+numpy
+scipy
+opencv-python
+pillow
+imagingcontrol4          # Imaging Source IC4 SDK Python wrapper (needs the IC4 driver/GenTL package from theimagingsource.com)
+pytest                   # only for tests/
+# oculus_reader: install from the repo you already use (Quest 3 fork), e.g.
+#   pip install -e ~/oculus_reader
+# tkinter is system-wide on Ubuntu: sudo apt install python3-tk
